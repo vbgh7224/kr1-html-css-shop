@@ -33,7 +33,7 @@
 
 ## Ссылка на опубликованный проект
 
-GitHub Pages: https://github.com/vbgh7224/kr1-html-css-shop.git
+GitHub Pages: https://vbgh7224.github.io/kr1-html-css-shop/
 
 ## Постановка контрольной работы №1
 

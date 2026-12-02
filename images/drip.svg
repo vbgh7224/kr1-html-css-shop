@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Коробка с дрип-пакетами">
+  <rect width="400" height="300" fill="#f1e6d8"/>
+  <path d="M130 70 h140 l14 20 v170 a10 10 0 0 1 -10 10 h-148 a10 10 0 0 1 -10 -10 v-170 z" fill="#6b7f4a"/>
+  <rect x="130" y="62" width="140" height="18" rx="4" fill="#00000026"/>
+  <rect x="150" y="130" width="100" height="70" rx="6" fill="#ffffff"/>
+  <text x="200" y="172" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">ДРИП</text>
+  <circle cx="200" cy="105" r="10" fill="#ffffff55"/>
+</svg>

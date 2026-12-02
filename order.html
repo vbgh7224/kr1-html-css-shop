@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оформление заявки — Кофейня «Зерно»</title>
+  <meta name="description" content="Оставьте заявку на кофе «Зерно»: укажите контакты и выберите товар, мы свяжемся с вами для подтверждения.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">Зерно</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container" id="main">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Заявка</li>
+      </ol>
+    </nav>
+
+    <h1 class="page-heading">Оформление заявки</h1>
+    <p class="page-lead">Заполните форму, и мы свяжемся с вами для подтверждения заказа и доставки.</p>
+
+    <p class="status-message" id="success-message" role="status" tabindex="-1" hidden>
+      Форма успешно отправлена! Мы свяжемся с вами в ближайшее время.
+    </p>
+
+    <form class="order-form" id="order-form" action="#" method="post" data-status="success-message" novalidate>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-name">Имя</label>
+      <input class="order-form__input" id="order-name" name="name" type="text" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+    </div>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-email">E-mail</label>
+      <input class="order-form__input" id="order-email" name="email" type="email" placeholder="example@mail.ru" autocomplete="email" required>
+    </div>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-phone">Телефон</label>
+      <input class="order-form__input" id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" autocomplete="tel" aria-describedby="order-phone-hint" required>
+      <small class="order-form__hint" id="order-phone-hint">Формат: +7 (900) 000-00-00</small>
+    </div>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-product">Товар</label>
+      <select class="order-form__input" id="order-product" name="product" required>
+        <option value="">Выберите товар</option>
+        <option value="ethiopia">Эфиопия Иргачефф</option>
+        <option value="colombia">Колумбия Супремо</option>
+        <option value="brazil">Бразилия Сантос</option>
+        <option value="espresso">Смесь «Эспрессо»</option>
+        <option value="drip">Дрип-пакеты, 10 шт.</option>
+        <option value="grinder">Ручная кофемолка</option>
+      </select>
+    </div>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-date">Дата связи</label>
+      <input class="order-form__input" id="order-date" name="date" type="date" >
+    </div>
+    <div class="order-form__field">
+      <label class="order-form__label" for="order-comment">Комментарий</label>
+      <textarea class="order-form__input" id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
+    </div>
+    <div class="order-form__field order-form__agreement">
+      <input class="order-form__checkbox" id="order-agreement" name="agreement" type="checkbox" required>
+      <label for="order-agreement">Я согласен на обработку персональных данных</label>
+    </div>
+
+      <div class="order-form__actions">
+        <button class="button" type="submit">Отправить заявку</button>
+        <a class="button button--secondary" href="catalog.html">Вернуться в каталог</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__inner container">
+      <div class="site-footer__column">
+        <p class="site-footer__title">Кофейня «Зерно»</p>
+        <p class="site-footer__text">г. Москва, ул. Кофейная, 1<br>
+          <a class="site-footer__link" href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+        <p class="site-footer__text">&copy; 2026 Учебный проект по дисциплине «Фронтенд и бэкенд разработка»</p>
+      </div>
+      <ul class="site-footer__links">
+        <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+        <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+        <li><a class="site-footer__link" href="#contacts">Контакты</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">&uarr;</a>
+</body>
+</html>
